@@ -20,4 +20,4 @@ I also gave a talk in CiE 2026. [See [extended abstract repo](https://github.com
 ## Want to Connect?
  You can reach me on [Linkedin](https://www.linkedin.com/in/fghasemi/), or via my email at ghasemi[dot]fateme33[at]gmail[dot]com.
  
- Want to see my resume? [See [here](https://github.com/sfzgzs/sfzgzs/blob/main/Fateme_Ghasemi_Resume.pdf).]
+ Want to see my resume (as of  Feb 11, 2026)? [See [here](https://github.com/sfzgzs/sfzgzs/blob/main/Fateme_Ghasemi_Resume.pdf).]
