@@ -15,7 +15,6 @@ I also gave a talk in CiE 2026. [See [extended abstract repo](https://github.com
 ## Deprecated Projects
  - some Leetcode problems. [[Here](https://github.com/sfzgzs/leetcode-problems)]
  - [Linear Programming] Experimenting with modeling and optimization of supply chain data with [Gurobi](https://www.gurobi.com/). [See [here](https://github.com/sfzgzs/gurobi-notes)]
- - formalizing the proofs in my [Master's thesis](https://macsphere.mcmaster.ca/handle/11375/31564), in [Lean](https://lean-lang.org/). [See [Here](https://github.com/sfzgzs/whilecc-approximability)]
 
 ## Want to Connect?
  You can reach me on [Linkedin](https://www.linkedin.com/in/fghasemi/), or via my email at ghasemi[dot]fateme33[at]gmail[dot]com.
