@@ -9,11 +9,11 @@ I gave a talk at CCC 2025. [See [extended abstract](https://github.com/sfzgzs/th
 I also gave a talk in CiE 2026. [See [extended abstract repo](https://github.com/sfzgzs/cie-2026-extended-abstract), [slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main.pdf), and [incremental slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main-inc.pdf)]
  
 ## Currently I am:
- - a research assistant at McMaster University, working with Bill Smyth & George Karakostas. (I'll be starting my PhD in Sep 2026.)
- - doing some Leetcode. [See [Here](https://github.com/sfzgzs/leetcode-problems)]
+ - a Computer Science PhD student at McMaster.
  - doing some photography on the side when I get any free time. [See [Instagram](https://www.instagram.com/shots_by_fateme/), [Flickr](https://www.flickr.com/photos/shots_by_fateme/), and [my page](https://shotsbyfateme.wordpress.com/).]
 
 ## Deprecated Projects
+ - some Leetcode problems. [[Here](https://github.com/sfzgzs/leetcode-problems)]
  - [Linear Programming] Experimenting with modeling and optimization of supply chain data with [Gurobi](https://www.gurobi.com/). [See [here](https://github.com/sfzgzs/gurobi-notes)]
  - formalizing the proofs in my [Master's thesis](https://macsphere.mcmaster.ca/handle/11375/31564), in [Lean](https://lean-lang.org/). [See [Here](https://github.com/sfzgzs/whilecc-approximability)]
 
