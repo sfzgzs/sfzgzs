@@ -6,7 +6,7 @@
 
 I gave a talk at CCC 2025. [See [extended abstract](https://github.com/sfzgzs/thesis/blob/main/CCC2025_extended_abstract.pdf), [slides](https://github.com/sfzgzs/thesis/blob/main/CCC-2025/main-handout.pdf), and [incremental slides](https://github.com/sfzgzs/thesis/blob/main/CCC-2025/main-inc.pdf).]
 
-I also gave a talk in CiE 2026. [See [extended abstract repo](https://github.com/sfzgzs/cie-2026-extended-abstract), [slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main.pdf), and [incremental slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main-inc.pdf)]
+I also gave a talk at CiE 2026. [See [extended abstract repo](https://github.com/sfzgzs/cie-2026-extended-abstract), [slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main.pdf), and [incremental slides](https://github.com/sfzgzs/cie-2026-slides/blob/main/main-inc.pdf)]
  
 ## Currently I am:
  - a Computer Science PhD student at McMaster.
